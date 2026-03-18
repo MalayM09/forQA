@@ -1,8 +1,11 @@
+import { useState } from "react";
 import { Toaster } from "react-hot-toast";
 import UploadSection from "./components/UploadSection";
-import SearchSection from "./components/SearchSection";
+import DownloadSection from "./components/DownloadSection";
 
 export default function App() {
+    const [hasData, setHasData] = useState(false);
+
     return (
         <div className="app-bg flex flex-col">
             <Toaster position="top-right" toastOptions={{ style: { fontSize: '14px' } }} />
@@ -33,25 +36,25 @@ export default function App() {
                             Freshdesk Ticket Lookup
                         </h2>
                         <p className="text-gray-500 mt-1.5 text-sm leading-relaxed max-w-lg">
-                            Upload your cases CSV, then search by Chat ID to instantly get direct
-                            Freshdesk ticket links.
+                            Upload your cases CSV, then download a processed Excel file with
+                            clickable Freshdesk ticket URLs.
                         </p>
                     </div>
 
                     {/* Upload */}
-                    <UploadSection />
+                    <UploadSection onUploaded={() => setHasData(true)} />
 
                     {/* Divider */}
                     <div className="flex items-center gap-4">
                         <div className="flex-1 h-px bg-gray-200" />
                         <span className="text-xs font-medium text-gray-400 uppercase tracking-widest">
-                            Lookup
+                            Download
                         </span>
                         <div className="flex-1 h-px bg-gray-200" />
                     </div>
 
-                    {/* Search */}
-                    <SearchSection />
+                    {/* Download */}
+                    <DownloadSection hasData={hasData} />
 
                     {/* Spacer to push footer down */}
                     <div className="flex-1" />
