@@ -1,0 +1,19 @@
+INFO:     Will watch for changes in these directories: ['/Users/malaymishra/Desktop/forQA/freshdesk-lookup/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [9901] using WatchFiles
+INFO:     Started server process [9965]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:61585 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61675 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61675 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61878 - "GET /api/redirect?chat_id=NONEXISTENT HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61878 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61880 - "GET /api/redirect?chat_id=CS100546 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61919 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61922 - "GET /api/redirect?chat_id=CS57536 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61936 - "GET /api/redirect?chat_id=NONEXISTENT HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61939 - "GET /api/download HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61966 - "GET /api/download HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61969 - "GET /api/redirect?chat_id=CS57536 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61971 - "GET /api/redirect?chat_id=NONEXISTENT HTTP/1.1" 200 OK
