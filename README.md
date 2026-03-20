@@ -1,6 +1,6 @@
 # Freshdesk Ticket Lookup
 
-Internal tool to surface Freshdesk ticket links from a cases CSV via Chat ID lookup.
+Internal tool to process a cases CSV and generate a downloadable Excel file featuring clickable Freshdesk ticket URLs.
 
 ## Quick Start (Docker)
 
